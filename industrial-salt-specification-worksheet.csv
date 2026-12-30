@@ -1,0 +1,11 @@
+Parameter,Unit,Reporting basis,Buyer requirement,Agreed test method,Supplier specification,Actual lot result,Acceptance,Notes
+Sodium chloride (NaCl),% by mass,Dry or as-received,,,,,,Confirm required basis
+Moisture,% by mass,As agreed,,,,,,
+Water-insoluble matter,% by mass,As agreed,,,,,,
+Calcium,% or mg/kg,As agreed,,,,,,When relevant
+Magnesium,% or mg/kg,As agreed,,,,,,When relevant
+Sulphate,% or mg/kg,As agreed,,,,,,When relevant
+Particle-size range,mm or sieve fraction,As agreed,,,,,,
+Additive status,Declaration,As agreed,,,,,,
+Appearance,Description,Visual,,,,,,
+Other application-specific impurity,As agreed,As agreed,,,,,,Add rows as needed
